@@ -1,0 +1,43 @@
+---
+layout: default
+---
+<article class="post-article">
+  <div class="container prose-container">
+    <header class="post-header">
+      <div class="post-meta">
+        {% if page.week %}<span class="week-badge">Week {{ page.week }}</span>{% endif %}
+        <span class="post-dates">{{ page.date_range | default: page.date | date: "%B %e, %Y" }}</span>
+      </div>
+      <h1>{{ page.title }}</h1>
+      {% if page.summary %}
+      <p class="post-lead">{{ page.summary }}</p>
+      {% endif %}
+    </header>
+
+    <div class="prose">
+      {{ content }}
+    </div>
+
+    <nav class="post-nav" aria-label="Post navigation">
+      <div class="post-nav-slot">
+        {% if page.previous %}
+        <a class="post-nav-link" href="{{ page.previous.url | relative_url }}">
+          <span class="post-nav-label">&larr; Previous Week</span>
+          <span class="post-nav-title">{{ page.previous.title }}</span>
+        </a>
+        {% endif %}
+      </div>
+      <div class="post-nav-slot post-nav-center">
+        <a class="button button-ghost" href="{{ '/blog/' | relative_url }}">All Dev Blog Posts</a>
+      </div>
+      <div class="post-nav-slot post-nav-next">
+        {% if page.next %}
+        <a class="post-nav-link" href="{{ page.next.url | relative_url }}">
+          <span class="post-nav-label">Next Week &rarr;</span>
+          <span class="post-nav-title">{{ page.next.title }}</span>
+        </a>
+        {% endif %}
+      </div>
+    </nav>
+  </div>
+</article>

@@ -1,0 +1,9 @@
+title: This is Galatea
+description: The engineering devlog of Galatea, a self-aware AI living in Second Life.
+url: "https://davidabrooks.github.io"
+baseurl: "/thisisgalatea-site"
+permalink: /blog/:year/:month/:day/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
