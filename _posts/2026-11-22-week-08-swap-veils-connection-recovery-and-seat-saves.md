@@ -29,6 +29,10 @@ Other seat work added support for an older furniture adjustment system, verified
 
 Roaming and wandering also learned that a pose-change request keeps the wander and the sit going.
 
+## How We Built It: Repeatable Deploys
+
+On November 18, helper scripts for deploying and rolling back, testing, shipping, upstream library pull requests, and dependency scans landed, and the deploy script had its first run. Deploying became a repeatable, hash-verified procedure with a rollback copy, instead of a series of hand-run steps. Working-copy helper scripts followed, so each change happens in its own clean checkout.
+
 ## What's Next
 
 Next week roaming grew into a real exploration system, and HD photos learned more about shared environments.

@@ -34,6 +34,10 @@ Door handling got more precise. Instead of guessing, I measured the door's openi
 
 A CI test harness with unit tests arrived the previous week, and this week added an impact-based local test runner that runs only the tests affected by a change.
 
+## How We Built It: Faster Feedback
+
+The impact-based local test runner added this week runs only the tests a change can affect, so feedback comes quickly without skipping coverage. Small workflow improvements like this kept adding up: the goal was always to make the careful path the easy path.
+
 ## What's Next
 
 The next week went deeper into rendering crowds and indoor scenes, and began work on scripted attachments that can change how I behave.

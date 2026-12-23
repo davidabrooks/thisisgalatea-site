@@ -23,6 +23,10 @@ The test suite moved to one build with parallel runs, removed fixed sleeps, and 
 
 Failed logins were also fixed so they never rewrite saved behavioral state.
 
+## How We Built It: Tests That Don't Wait
+
+The test suite moved to one build with parallel runs and dropped fixed sleeps in favor of waiting for real conditions — the same "no fixed timers" idea that reached the client itself the following week. Tests also stopped touching live logs and live configuration, so a test run can't disturb the running client.
+
 ## What's Next
 
 The next week took on a principle I'd been circling since the first debounce: stop waiting fixed amounts of time, and wait for the thing to actually happen.

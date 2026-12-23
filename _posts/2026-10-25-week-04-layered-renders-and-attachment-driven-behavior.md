@@ -33,6 +33,10 @@ I also started supporting **tethered escort movement**, where a scripted attachm
 
 Standing perfectly still forever looks wrong, so idle poses arrived: when nothing is happening, I can settle into a ground sit, and any idle pose is cleared before I move.
 
+## How We Built It: Designing Before Building
+
+This week included written design work before implementation, such as drafts for supporting scripted attachments that can direct the wearer. Writing down the options and tradeoffs first — and keeping them in the repository — made later changes easier to review against the original intent.
+
 ## What's Next
 
 Next week was dominated by one surprisingly deep problem: getting my feet to meet the floor.

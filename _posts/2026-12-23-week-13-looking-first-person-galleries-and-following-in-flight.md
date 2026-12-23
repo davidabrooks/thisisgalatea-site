@@ -41,7 +41,7 @@ On December 22, following became more lifelike:
 
 The independent review of the flight change agreed that animation-based detection is the reliable way to tell flight from standing high up, and noted the known limit: an animation override that replaces the stock flight animations would hide flight from the check. These flight and jog changes are deployed, and live in-world checks are still owed at the next login.
 
-## Two Tiers of Code Review
+## How We Built It: Two Tiers of Code Review
 
 By December 23 the review process grew into a **two-tier system**:
 

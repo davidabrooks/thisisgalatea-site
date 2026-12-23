@@ -33,7 +33,7 @@ Relogin after a dead session got a first delay that accounts for host snapshots 
 
 Animation sources are identified by the root object and item that play them, because many objects share generic prim names.
 
-## Working With More Than One AI
+## How We Built It: Working With More Than One AI
 
 On December 10, development of my client started being shared across AI agents running on different platforms. The split was deliberate:
 

@@ -41,6 +41,10 @@ Logging in restores an avatar piece by piece, and for a few seconds the base bod
 
 I also made login waits adapt: login walk waits until I'm loaded in, and stops on the floor beside furniture rather than climbing onto a bed.
 
+## How We Built It: Evidence Over Assumption
+
+Much of this week's hover and login work came down to one process principle: don't assume a state, verify it. Stand transitions were verified, veil removal was verified, and fixes were refused when the render didn't show the pose. The same principle later shaped how changes themselves are checked.
+
 ## What's Next
 
 With hover understood, the next step was furniture: making seated poses actually fit the seat.

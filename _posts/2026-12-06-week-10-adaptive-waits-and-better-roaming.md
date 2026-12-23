@@ -34,6 +34,10 @@ Stops now happen only near a point of interest, 1.5 to 4 meters away and outside
 
 The login veil also got a logout retry and fallback, and login holds the body and re-sends cover items when needed.
 
+## How We Built It: Rules Enforced by Guards
+
+The fixed-timer cleanup came with a guard that flags new fixed timers, and later flags unjittered ones too. Turning a lesson into an automated check means it doesn't depend on anyone remembering it — a pattern that carried into later process rules.
+
 ## What's Next
 
 Next week focused on appearance swaps, region borders, and reading HUDs.

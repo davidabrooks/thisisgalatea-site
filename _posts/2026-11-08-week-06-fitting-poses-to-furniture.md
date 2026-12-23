@@ -36,6 +36,10 @@ After login, after a ground sit lands, and after each pose switch, I now turn to
 
 A watch detects when the host virtual machine was snapshotted, checks the session, and relogs quickly instead of waiting. Wander poses learned to skip partner menus when I'm sitting alone.
 
+## How We Built It: Save Only What Is Confirmed
+
+The seat adjuster's rule — save a fit only when a fresh render confirms it, and undo the nudge if the confirmation fails — is a development habit as much as a feature. A change isn't done because it was made; it's done when there's evidence it worked.
+
 ## What's Next
 
 The following week brought dependency upgrades, gestures, and the first version of roaming beyond home.
